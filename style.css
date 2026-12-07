@@ -922,23 +922,25 @@ footer p {
     color: var(--black);
 }
 
-/* RESPONSIVE TIMELINE */
+
+/* WOMEN'S SPORTS TIMELINE */
 .timeline-section {
     width: 100%;
-    padding: 70px 8%;
+    padding: 85px 4%;
     background-color: var(--cream);
     text-align: center;
 }
 
 .timeline-section h2 {
-    margin-bottom: 35px;
+    margin-bottom: 45px;
 }
 
 .timeline-container {
     position: relative;
     width: 100%;
-    height: 650px;
+    height: 900px;
     overflow: hidden;
+    margin: 0 auto;
 }
 
 .timeline-container iframe {
@@ -947,26 +949,36 @@ footer p {
     left: 0;
     width: 100%;
     height: 100%;
-    border: 0;
+    border: none;
 }
 
-/* MOBILE */
+/* TABLETS */
 @media (max-width: 768px) {
     .timeline-section {
-        padding: 45px 5%;
+        padding: 60px 3%;
     }
 
     .timeline-section h2 {
-        font-size: 28px;
+        font-size: 30px;
+        margin-bottom: 30px;
     }
 
     .timeline-container {
-        height: 750px;
+        height: 850px;
     }
 }
 
+/* PHONES */
 @media (max-width: 480px) {
+    .timeline-section {
+        padding: 45px 2%;
+    }
+
+    .timeline-section h2 {
+        font-size: 25px;
+    }
+
     .timeline-container {
-        height: 800px;
+        height: 850px;
     }
 }
