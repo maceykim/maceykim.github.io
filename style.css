@@ -894,3 +894,30 @@ footer p {
     }
 
 }
+.back-home {
+    position: absolute;
+    top: 25px;
+    right: 8%;
+    z-index: 1000;
+    padding: 0;
+    background: transparent;
+}
+
+.back-home-button {
+    display: inline-block;
+    color: var(--black);
+    background-color: transparent;
+    border: 1px solid var(--pink);
+    padding: 11px 22px;
+    font-family: var(--body-font);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.back-home-button:hover {
+    background-color: var(--pink);
+    color: var(--black);
+}
