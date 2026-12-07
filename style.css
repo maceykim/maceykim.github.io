@@ -1051,112 +1051,221 @@ footer p {
     }
 }
 
-/* CONTACT PAGE */
+
+/* =================================
+   CONTACT PAGE - EDITORIAL DESIGN
+================================= */
+
 .contact-hero {
-    padding: 150px 10% 85px;
     background-color: var(--beige);
     text-align: center;
+    padding: 150px 8% 75px;
 }
 
 .contact-hero h1 {
     font-family: var(--heading-font);
     font-size: clamp(55px, 9vw, 100px);
-    margin: 15px 0;
+    margin: 15px 0 20px;
+    color: var(--black);
+    letter-spacing: -2px;
 }
 
 .contact-intro {
-    max-width: 680px;
+    max-width: 590px;
     margin: 0 auto;
+    color: var(--muted);
+    font-size: 15px;
     line-height: 1.9;
 }
 
+/* MAIN CONTACT AREA */
+
 .contact-content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    padding: 85px 8%;
     background-color: var(--cream);
+    padding: 75px 10%;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 28px;
+    align-items: stretch;
 }
 
-.contact-card {
-    padding: 35px 25px;
+/* LARGE EMAIL CARD */
+
+.contact-main-card {
     background-color: var(--white);
     border: 1px solid var(--blush);
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 390px;
 }
 
-.contact-card h2 {
+.contact-main-card h2 {
     font-family: var(--heading-font);
-    font-size: 30px;
-    margin: 20px 0 15px;
+    font-size: clamp(32px, 4vw, 48px);
+    color: var(--black);
+    line-height: 1.15;
+    margin: 20px 0;
 }
 
-.contact-card p:not(.eyebrow) {
-    line-height: 1.8;
+.contact-main-card > p:not(.eyebrow) {
     color: var(--muted);
+    line-height: 1.9;
+    max-width: 430px;
 }
 
-.contact-email,
-.contact-link {
-    display: inline-block;
-    margin-top: 20px;
+/* EMAIL FEATURE BOX */
+
+.email-box {
+    background-color: var(--blush);
+    padding: 25px;
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.email-box p {
     color: var(--deep-pink);
-    font-size: 13px;
+    font-size: 10px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
+}
+
+.email-box a {
+    color: var(--black);
+    font-family: var(--heading-font);
+    font-size: clamp(19px, 2.5vw, 27px);
     text-decoration: none;
     overflow-wrap: anywhere;
 }
 
-.contact-email:hover,
-.contact-link:hover {
+.email-box span {
+    color: var(--deep-pink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+}
+
+/* SMALLER CONTACT CARDS */
+
+.contact-small-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.contact-card {
+    background-color: var(--white);
+    border: 1px solid var(--blush);
+    padding: 35px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--pink);
+}
+
+.contact-card h3 {
+    font-family: var(--heading-font);
+    font-size: 29px;
+    color: var(--black);
+    margin: 16px 0 12px;
+}
+
+.contact-card p:not(.eyebrow) {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.contact-card a {
+    color: var(--deep-pink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+.contact-card a:hover {
     color: var(--black);
 }
 
+/* CLOSING SECTION */
+
 .contact-closing {
-    padding: 75px 10%;
     background-color: var(--beige);
+    padding: 75px 10%;
     text-align: center;
 }
 
 .contact-closing h2 {
     font-family: var(--heading-font);
-    font-size: 35px;
-}
-
-.contact-closing p {
-    margin: 15px 0 25px;
+    font-size: clamp(28px, 4vw, 42px);
+    color: var(--black);
+    margin: 15px 0 28px;
 }
 
 .contact-closing a {
     color: var(--deep-pink);
-    text-decoration: none;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
+    text-decoration: none;
 }
 
-/* CONTACT PAGE MOBILE RESPONSIVENESS */
+/* MOBILE RESPONSIVENESS */
+
 @media (max-width: 850px) {
     .contact-content {
         grid-template-columns: 1fr;
         padding: 55px 7%;
     }
 
-    .contact-card {
-        padding: 30px;
+    .contact-main-card {
+        min-height: auto;
+        padding: 40px 30px;
+    }
+
+    .contact-small-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 550px) {
     .contact-hero {
-        padding: 130px 7% 65px;
+        padding: 130px 7% 60px;
+    }
+
+    .contact-small-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 30px;
+    }
+
+    .contact-content {
+        padding: 40px 6%;
+        gap: 20px;
+    }
+
+    .email-box {
+        padding: 20px;
     }
 
     .contact-closing {
         padding: 55px 7%;
-    }
-
-    .contact-closing h2 {
-        font-size: 28px;
     }
 }
