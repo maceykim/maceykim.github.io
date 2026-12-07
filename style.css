@@ -1370,3 +1370,13 @@ footer p {
     }
 }
 
+/* AUDIO POSTCARD PROJECT CARD */
+
+.project-preview-audio {
+    background-color: var(--cream);
+}
+
+.project-preview-audio:hover {
+    border-color: var(--pink);
+}
+
