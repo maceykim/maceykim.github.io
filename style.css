@@ -707,3 +707,190 @@ footer p {
     }
 
 }
+
+/* =========================================
+   ABOUT PAGE DESIGN
+========================================= */
+
+.about-page {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 75px 35px;
+}
+
+/* TOP INTRODUCTION */
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 75px;
+    margin-bottom: 100px;
+}
+
+/* HEADSHOT */
+
+.about-photo {
+    position: relative;
+}
+
+.about-photo img {
+    width: 100%;
+    max-width: 420px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    border-radius: 190px 190px 5px 5px;
+    box-shadow: 15px 15px 0 var(--blush);
+}
+
+/* ABOUT HEADING */
+
+.about-heading h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(55px, 7vw, 85px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.pink-line {
+    width: 60px;
+    height: 4px;
+    background-color: var(--pink);
+    margin: 20px 0 25px;
+    border-radius: 5px;
+}
+
+/* ACADEMIC DESCRIPTION */
+
+.about-academic {
+    font-family: var(--body-font);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.9;
+    color: var(--soft-black);
+    max-width: 500px;
+}
+
+/* PERSONAL STORY */
+
+.about-story {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 65px 0;
+    border-top: 1px solid #E9DFD7;
+}
+
+.about-story h2 {
+    font-size: clamp(38px, 5vw, 53px);
+    margin-bottom: 35px;
+}
+
+.about-story p:not(.eyebrow) {
+    font-family: var(--body-font);
+    font-size: 16px;
+    line-height: 2;
+    color: #625C58;
+    margin-bottom: 25px;
+}
+
+.about-story .about-closing {
+    background-color: var(--beige);
+    border-left: 4px solid var(--pink);
+    padding: 25px 30px;
+    color: var(--black);
+    font-weight: 600;
+    margin-top: 35px;
+}
+
+/* CLOSING FEATURE */
+
+.about-bottom {
+    text-align: center;
+    background-color: var(--black);
+    color: white;
+    padding: 65px 30px;
+    margin-top: 45px;
+    border-radius: 5px;
+}
+
+.about-bottom h2 {
+    color: white;
+    font-size: clamp(40px, 5vw, 60px);
+}
+
+.about-bottom h2::after {
+    margin: 20px auto;
+}
+
+.about-bottom .eyebrow {
+    color: var(--pink);
+}
+
+.about-bottom .button {
+    background-color: var(--pink);
+    color: var(--black);
+    border-color: var(--pink);
+}
+
+.about-bottom .button:hover {
+    background-color: white;
+    border-color: white;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 750px) {
+
+    .about-page {
+        padding: 45px 22px;
+    }
+
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        margin-bottom: 65px;
+    }
+
+    .about-photo img {
+        max-width: 320px;
+        height: 390px;
+        margin: 0 auto;
+    }
+
+    .about-heading {
+        text-align: center;
+    }
+
+    .about-heading h1 {
+        font-size: 58px;
+    }
+
+    .about-heading .pink-line {
+        margin: 20px auto;
+    }
+
+    .about-academic {
+        margin: auto;
+    }
+
+    .about-story {
+        padding: 45px 0;
+    }
+
+    .about-story p:not(.eyebrow) {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .about-bottom {
+        padding: 50px 20px;
+    }
+
+}
