@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Rise of Women's Sports</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OPENING SECTION -->
+
+    <header class="hero">
+
+        <p class="eyebrow">NCAA ATHLETICS | THE DATA</p>
+
+        <h1>THE RISE OF<br>WOMEN'S SPORTS</h1>
+
+        <p class="intro">
+            From the softball diamond to the basketball court,
+            women's college athletics have experienced
+            significant growth. Explore the numbers behind
+            the changing landscape of NCAA sports.
+        </p>
+
+        <a href="#explore" class="explore-button">
+            EXPLORE THE GROWTH ↓
+        </a>
+
+    </header>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="introduction">
+
+        <p class="eyebrow">THE BIGGER PICTURE</p>
+
+        <h2>More than just a game.</h2>
+
+        <p>
+            Women's college athletics have transformed over
+            the past several decades. As opportunities have
+            expanded, more women have been able to compete
+            across NCAA sports.
+        </p>
+
+        <p>
+            But how much has participation actually grown?
+            And which sports have experienced the biggest
+            changes? The data helps tell that story.
+        </p>
+
+    </section>
+
+
+    <!-- INTERACTIVE SPORTS SECTION -->
+
+    <section id="explore" class="sports-section">
+
+        <p class="eyebrow">EXPLORE THE NUMBERS</p>
+
+        <h2>THE GROWTH OF WOMEN'S SPORTS</h2>
+
+        <p>
+            Select a sport below to discover its participation
+            growth between 2001 and 2025.
+        </p>
+
+        <div class="sports-grid">
+
+            <button onclick="showSport('lacrosse')">
+                <img src="NCAALacrosse.jpg" alt="Women's lacrosse">
+                LACROSSE
+            </button>
+
+            <button onclick="showSport('soccer')">
+                <img src="NCAASoccer.jpg" alt="Women's soccer">
+                SOCCER
+            </button>
+
+            <button onclick="showSport('volleyball')">
+                <img src="NCAAVolleyball.jpg" alt="Women's volleyball">
+                VOLLEYBALL
+            </button>
+
+            <button onclick="showSport('softball')">
+                <img src="NCAASoftball.jpg" alt="Women's softball">
+                SOFTBALL
+            </button>
+
+            <button onclick="showSport('basketball')">
+                <img src="NCAABasketball.jpg" alt="Women's basketball">
+                BASKETBALL
+            </button>
+
+        </div>
+
+        <div class="sport-result">
+
+            <p class="eyebrow">PARTICIPATION GROWTH</p>
+
+            <h3 id="sport-name">LACROSSE</h3>
+
+            <div class="growth-number" id="growth">
+                +175.4%
+            </div>
+
+            <p id="sport-description">
+                Lacrosse experienced the largest percentage
+                increase among the five sports featured.
+            </p>
+
+            <p class="data-note">
+                Percentage change since 2001, by 2025.
+            </p>
+
+        </div>
+
+        <p class="source">
+            Source: NCAA Sport Sponsorship and Participation Data.
+        </p>
+
+    </section>
+
+
+    <!-- TRANSITION TO DATA -->
+
+    <section class="transition">
+
+        <p class="eyebrow">BEHIND THE NUMBERS</p>
+
+        <h2>THE GROWTH GOES BEYOND THE FIELD.</h2>
+
+        <p>
+            While individual sports have experienced different
+            levels of growth, the bigger picture reveals how
+            women's participation has changed throughout
+            NCAA athletics.
+        </p>
+
+        <a href="#data" class="explore-button">
+            SEE THE DATA ↓
+        </a>
+
+    </section>
+
+
+   <!-- DATAWRAPPER CHARTS -->
+
+<section id="data" class="charts-section">
+
+    <p class="eyebrow">THE NUMBERS BEHIND THE STORY</p>
+
+    <h2>THE DATA BEHIND THE GROWTH</h2>
+
+    <p>
+        Women's college athletics have experienced
+        significant changes over the past two decades.
+        These visualizations explore how participation
+        has grown and which sports have experienced
+        the greatest increases.
+    </p>
+
+
+    <!-- CHART ONE -->
+
+    <div class="chart-container">
+
+        <h3>Women's Roster Spots Grew Faster Than Men's Since 2001</h3>
+
+        <p>
+            How has women's participation in NCAA athletics
+            changed compared to men's participation?
+        </p>
+
+        <iframe
+            title="Women's roster spots grew faster than men's since 2001"
+            aria-label="Line chart"
+            id="datawrapper-chart-WlhoC"
+            src="https://datawrapper.dwcdn.net/WlhoC/2/"
+            scrolling="no"
+            frameborder="0"
+            style="width: 100%; min-width: 100%; border: none;"
+            height="401">
+        </iframe>
+
+    </div>
+
+
+    <!-- CHART TWO -->
+
+    <div class="chart-container">
+
+        <h3>Growth of Student Athletes</h3>
+
+        <p>
+            How has participation changed across five
+            women's college sports?
+        </p>
+
+        <iframe
+            title="Growth of Student Athletes"
+            aria-label="Grouped Bars"
+            id="datawrapper-chart-k3sNj"
+            src="https://datawrapper.dwcdn.net/k3sNj/1/"
+            scrolling="no"
+            frameborder="0"
+            style="width: 100%; min-width: 100%; border: none;"
+            height="443">
+        </iframe>
+
+    </div>
+
+</section>
+
+
+<!-- DATAWRAPPER RESPONSIVE HEIGHT SCRIPT -->
+
+<script type="text/javascript">
+
+(function() {
+
+    window.addEventListener("message", function(event) {
+
+        if (event.data["datawrapper-height"] !== undefined) {
+
+            var iframes = document.querySelectorAll("iframe");
+
+            for (var chart in event.data["datawrapper-height"]) {
+
+                for (var i = 0; i < iframes.length; i++) {
+
+                    if (iframes[i].contentWindow === event.source) {
+
+                        iframes[i].style.height =
+                            event.data["datawrapper-height"][chart] + "px";
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    });
+
+})();
+
+</script>
+
+    </section>
+
+
+    <footer>
+        <p>THE RISE OF WOMEN'S COLLEGE SPORTS</p>
+        <p>Research and data: NCAA Sport Sponsorship and Participation Data</p>
+        <p>Created by Macey Kim</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
