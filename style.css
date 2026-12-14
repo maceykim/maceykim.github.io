@@ -2016,3 +2016,34 @@ footer p {
         align-items: flex-start;
     }
 }
+
+/* =================================
+   STORY BEHIND THE NUMBERS
+================================= */
+
+.story-section {
+    background-color: var(--white);
+    padding: 95px 15%;
+}
+
+.story-section h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 5vw, 55px);
+    color: var(--black);
+    margin: 18px 0 35px;
+}
+
+.story-section p:not(.eyebrow) {
+    color: var(--soft-black);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 25px;
+    max-width: 850px;
+}
+
+@media (max-width: 700px) {
+    .story-section {
+        padding: 65px 7%;
+    }
+}
+
