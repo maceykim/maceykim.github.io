@@ -2071,3 +2071,41 @@ footer p {
         line-height: 1.9;
     }
 }
+
+.source-highlight {
+    max-width: 760px;
+    margin: 55px auto 45px;
+    padding: 35px 40px;
+    background-color: var(--beige);
+    border-left: 4px solid var(--pink);
+    text-align: center;
+}
+
+.source-highlight .eyebrow {
+    color: var(--deep-pink);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.source-highlight h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    color: var(--black);
+    margin: 12px 0 20px;
+}
+
+.source-highlight p:not(.eyebrow) {
+    font-family: var(--body-font);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 620px;
+    margin: 0 auto 15px;
+    color: var(--soft-black);
+}
+
+.source-highlight .source-credit {
+    font-size: 12px;
+    font-style: italic;
+}
+
